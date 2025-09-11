@@ -17,8 +17,8 @@ The goal is to reduce booking conflicts, improve clinic organization, and make d
 
 ## Project Architecture
 
-<a href="https://drive.google.com/file/d/1RZldMQXqBD57m-mdi0YwYc1Nrr8I7yLE/view">
-  <img src="https://drive.google.com/uc?export=view&id=1RZldMQXqBD57m-mdi0YwYc1Nrr8I7yLE" alt="Project Diagram">
+<a href="https://drive.google.com/file/d/10O5r5l4JT8miW9PNkjRn33CxAzJiRJfB/view?usp=sharing">
+  <img src="https://drive.google.com/file/d/10O5r5l4JT8miW9PNkjRn33CxAzJiRJfB/view?usp=sharing" alt="DentOps class Diagram">
 </a>
 
 ---
